@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grievance Root-Cause Intelligence</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style - Copy.css">
+</head>
+<body>
+<main>
+<header>
+<button class="ghost" id="lang">हिंदी</button>
+<h1>Fix the cause, not the complaint</h1>
+<p id="intro"></p>
+</header>
+<div class="kpis" id="kpis"></div>
+<section><h2>Use your own data</h2><p class="sub">x</p><input type="file" id="csv" accept=".csv,text/csv"><p id="csvMsg" style="color:var(--mute);font-size:13.5px;margin:8px 0 0"></p></section>
+<section><h2>Top recurring clusters</h2><p class="sub">Tap a cluster to see its root cause and the recommended fix.</p><div id="clusters"></div></section>
+<section id="detail"><h2 id="dTitle"></h2><p class="sub" id="dSub"></p><div class="row"><div><h3>Likely root cause</h3><p id="dCause"></p><h3>Where it concentrates</h3><p id="dWards"></p></div><div><h3>Recommended actions</h3><ul class="act" id="dActs"></ul><p><b id="dropL">Expected drop in repeats:</b> <span id="dDrop"></span></p></div></div></section>
+<div class="row"><section><h2>Root-cause breakdown</h2><p class="sub">Share of all complaints by cause category.</p><div id="causes"></div></section><section><h2>Early warnings</h2><p class="sub">Clusters growing faster than their normal weekly rate.</p><div id="warn"></div></section></div>
+<section><h2>Hotspot map by ward</h2><p class="sub">Complaints per week for the selected cluster. Darker means more.</p><div class="scroll"><div class="grid" id="heat"></div></div></section>
+<section><h2>Closure quality by office</h2><p class="sub">Share of complaints closed and then reopened within 30 days. A high reopen rate suggests the fix did not hold.</p><div class="scroll"><table id="offices"></table></div></section>
+<section><h2>Try a new complaint</h2><p class="sub">Type or paste a complaint in Hindi, English, or Hinglish.</p><textarea id="inp" placeholder="e.g. Ward 12 mein 5 din se paani nahi aa raha"></textarea><div class="ex" id="ex"></div><button id="go">Analyse complaint</button> <button id="ai" class="ghost" style="display:none">Analyse with Claude</button><div id="out" aria-live="polite"></div></section>
+</main>
+<script src="script - Copy.js"></script>
+</body>
+</html>

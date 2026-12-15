@@ -1,0 +1,406 @@
+id,date,ward,department,complaint_text,status
+G1001,2026-10-06,9,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1002,2026-10-06,10,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Reopened
+G1003,2026-10-07,12,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Closed
+G1004,2026-10-07,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Reopened
+G1005,2026-10-07,4,"Sanitation, Zone B",Kachra 3 din se nahi uthaya gaya,In progress
+G1006,2026-10-07,12,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Reopened
+G1007,2026-10-07,6,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1008,2026-10-07,4,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,In progress
+G1009,2026-10-09,12,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Reopened
+G1010,2026-10-09,7,"Water Works, Zone A",Ward 7 mein 8 din se paani nahi aa raha,Closed
+G1011,2026-10-09,12,Public Works,"Gadda bhar diya tha, ab phir se bada ho gaya",Reopened
+G1012,2026-10-09,6,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Reopened
+G1013,2026-10-09,2,Social Welfare,Pension verification pending for months,Reopened
+G1014,2026-10-09,12,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,Closed
+G1015,2026-10-09,7,"Water Works, Zone A",Ward 7 mein 7 din se paani nahi aa raha,Closed
+G1016,2026-10-10,9,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1017,2026-10-10,10,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,In progress
+G1018,2026-10-10,7,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Closed
+G1019,2026-10-10,4,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1020,2026-10-10,6,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1021,2026-10-11,1,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Reopened
+G1022,2026-10-11,7,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Closed
+G1023,2026-10-11,2,"Water Works, Zone A",Ward 2 mein 3 din se paani nahi aa raha,Reopened
+G1024,2026-10-11,3,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",In progress
+G1025,2026-10-11,7,"Water Works, Zone A",Ward 7 mein 2 din se paani nahi aa raha,Reopened
+G1026,2026-10-11,9,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1027,2026-10-11,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,In progress
+G1028,2026-10-11,6,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Reopened
+G1029,2026-10-12,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,In progress
+G1030,2026-10-12,6,Public Works,"Gadda bhar diya tha, ab phir se bada ho gaya",Reopened
+G1031,2026-10-12,1,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Reopened
+G1032,2026-10-12,12,Public Works,Pothole patched last month has opened again,In progress
+G1033,2026-10-12,7,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1034,2026-10-13,11,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1035,2026-10-13,7,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Reopened
+G1036,2026-10-13,8,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Reopened
+G1037,2026-10-13,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1038,2026-10-13,3,Public Works,Sewer overflow near the market again,Closed
+G1039,2026-10-13,9,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1040,2026-10-14,9,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1041,2026-10-14,9,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",In progress
+G1042,2026-10-14,10,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Reopened
+G1043,2026-10-14,7,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Closed
+G1044,2026-10-14,9,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Closed
+G1045,2026-10-15,7,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Closed
+G1046,2026-10-15,9,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1047,2026-10-15,3,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Reopened
+G1048,2026-10-16,9,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1049,2026-10-16,11,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1050,2026-10-16,6,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1051,2026-10-16,5,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",Closed
+G1052,2026-10-16,2,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1053,2026-10-16,3,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1054,2026-10-16,10,Social Welfare,Budhapa pension installment nahi aayi,In progress
+G1055,2026-10-16,12,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",In progress
+G1056,2026-10-17,10,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1057,2026-10-17,7,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,Closed
+G1058,2026-10-17,3,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Reopened
+G1059,2026-10-17,1,Public Works,"Drain blocked, sewage entering houses",Reopened
+G1060,2026-10-17,7,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Reopened
+G1061,2026-10-17,9,"Sanitation, Zone B","Dustbin overflowing, waste not collected",In progress
+G1062,2026-10-18,7,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1063,2026-10-18,5,Social Welfare,Pension 7 mahine se nahi mili,Closed
+G1064,2026-10-18,6,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",Closed
+G1065,2026-10-18,12,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Closed
+G1066,2026-10-18,3,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Closed
+G1067,2026-10-18,9,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",Closed
+G1068,2026-10-18,2,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1069,2026-10-18,9,General,Park gate is locked in the evening,Closed
+G1070,2026-10-18,2,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",In progress
+G1071,2026-10-18,2,"Electrical, Zone C",Complaint closed but the light is still off,Closed
+G1072,2026-10-18,8,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",In progress
+G1073,2026-10-19,12,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Closed
+G1074,2026-10-19,7,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Closed
+G1075,2026-10-19,12,"Water Works, Zone A",Ward 12 mein 6 din se paani nahi aa raha,Closed
+G1076,2026-10-19,12,Public Works,Road patch work washed away after first rain,Reopened
+G1077,2026-10-19,1,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1078,2026-10-19,1,Public Works,Pothole patched last month has opened again,In progress
+G1079,2026-10-20,12,"Water Works, Zone A",Ward 12 mein 4 din se paani nahi aa raha,In progress
+G1080,2026-10-20,10,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Closed
+G1081,2026-10-20,1,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1082,2026-10-20,12,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Closed
+G1083,2026-10-20,8,"Electrical, Zone C",Complaint closed but the light is still off,Reopened
+G1084,2026-10-20,8,"Sanitation, Zone B","Dustbin overflowing, waste not collected",In progress
+G1085,2026-10-21,6,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1086,2026-10-21,11,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Closed
+G1087,2026-10-21,9,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1088,2026-10-21,6,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1089,2026-10-21,9,Public Works,"Drain blocked, sewage entering houses",Closed
+G1090,2026-10-21,9,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1091,2026-10-21,7,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Reopened
+G1092,2026-10-21,9,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Reopened
+G1093,2026-10-22,2,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",In progress
+G1094,2026-10-22,8,"Sanitation, Zone B","Dustbin overflowing, waste not collected",In progress
+G1095,2026-10-22,6,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",In progress
+G1096,2026-10-22,1,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1097,2026-10-22,7,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,Closed
+G1098,2026-10-22,6,Social Welfare,Budhapa pension installment nahi aayi,In progress
+G1099,2026-10-22,8,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1100,2026-10-22,4,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1101,2026-10-22,10,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1102,2026-10-23,9,Public Works,Sewer overflow near the market again,Reopened
+G1103,2026-10-23,6,Social Welfare,Pension 8 mahine se nahi mili,Closed
+G1104,2026-10-23,3,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Reopened
+G1105,2026-10-23,6,Social Welfare,Pension 6 mahine se nahi mili,Closed
+G1106,2026-10-23,12,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Closed
+G1107,2026-10-23,5,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Closed
+G1108,2026-10-23,1,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,In progress
+G1109,2026-10-23,11,"Electrical, Zone C",Street light flickering and off every night,Closed
+G1110,2026-10-23,12,"Water Works, Zone A",Ward 12 mein 4 din se paani nahi aa raha,Closed
+G1111,2026-10-23,4,Public Works,"Gadda bhar diya tha, ab phir se bada ho gaya",In progress
+G1112,2026-10-23,4,General,Request for new ration card,Closed
+G1113,2026-10-24,9,Public Works,"Nali overflow ho rahi hai, safai nahi hui",Closed
+G1114,2026-10-24,12,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Closed
+G1115,2026-10-24,7,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1116,2026-10-24,10,Social Welfare,Budhapa pension installment nahi aayi,In progress
+G1117,2026-10-24,11,"Electrical, Zone C","Streetlight not working for 4 days, area is dark",Reopened
+G1118,2026-10-24,8,General,Trade licence renewal delay,Closed
+G1119,2026-10-24,5,Social Welfare,Budhapa pension installment nahi aayi,Closed
+G1120,2026-10-24,12,Public Works,"Gadda bhar diya tha, ab phir se bada ho gaya",Closed
+G1121,2026-10-24,10,Public Works,"नाली जाम है, गंदा पानी बह रहा है",In progress
+G1122,2026-10-24,5,"Water Works, Zone A",Ward 5 mein 9 din se paani nahi aa raha,Closed
+G1123,2026-10-25,9,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1124,2026-10-25,6,Public Works,Pothole patched last month has opened again,Reopened
+G1125,2026-10-25,3,Public Works,Sewer overflow near the market again,Reopened
+G1126,2026-10-25,10,General,Noise from marriage hall at night,Closed
+G1127,2026-10-25,8,"Electrical, Zone C",Street light flickering and off every night,Reopened
+G1128,2026-10-25,12,Public Works,Road patch work washed away after first rain,In progress
+G1129,2026-10-25,1,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,In progress
+G1130,2026-10-26,8,"Electrical, Zone C","Streetlight not working for 9 days, area is dark",Reopened
+G1131,2026-10-26,9,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1132,2026-10-26,3,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",In progress
+G1133,2026-10-26,12,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Closed
+G1134,2026-10-27,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Reopened
+G1135,2026-10-27,6,Social Welfare,"Pension payment pending, told to visit another office",Reopened
+G1136,2026-10-27,9,Public Works,"Drain blocked, sewage entering houses",In progress
+G1137,2026-10-27,7,"Water Works, Zone A",Ward 7 mein 3 din se paani nahi aa raha,Closed
+G1138,2026-10-27,1,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,Reopened
+G1139,2026-10-27,3,"Electrical, Zone C","Streetlight not working for 2 days, area is dark",Closed
+G1140,2026-10-27,9,Public Works,Sewer overflow near the market again,Reopened
+G1141,2026-10-27,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1142,2026-10-28,2,"Electrical, Zone C",Street light flickering and off every night,Reopened
+G1143,2026-10-28,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Reopened
+G1144,2026-10-28,6,Social Welfare,Pension verification pending for months,Closed
+G1145,2026-10-28,12,"Water Works, Zone A",Ward 12 mein 9 din se paani nahi aa raha,Reopened
+G1146,2026-10-28,1,"Sanitation, Zone B",Kachra 8 din se nahi uthaya gaya,Closed
+G1147,2026-10-28,9,Public Works,"Drain blocked, sewage entering houses",Closed
+G1148,2026-10-28,11,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Reopened
+G1149,2026-10-28,6,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1150,2026-10-28,6,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",Closed
+G1151,2026-10-29,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1152,2026-10-29,1,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",In progress
+G1153,2026-10-29,6,Public Works,Road patch work washed away after first rain,In progress
+G1154,2026-10-29,1,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1155,2026-10-29,12,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,Closed
+G1156,2026-10-29,7,"Water Works, Zone A",Ward 7 mein 3 din se paani nahi aa raha,Closed
+G1157,2026-10-29,7,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Closed
+G1158,2026-10-29,7,Public Works,Sewer overflow near the market again,Closed
+G1159,2026-10-29,6,Social Welfare,Pension 9 mahine se nahi mili,Closed
+G1160,2026-10-29,4,"Sanitation, Zone B",Kachra 8 din se nahi uthaya gaya,Closed
+G1161,2026-10-29,10,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1162,2026-10-30,9,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1163,2026-10-30,8,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1164,2026-10-30,2,"Electrical, Zone C",Complaint closed but the light is still off,Reopened
+G1165,2026-10-30,6,Public Works,Road patch work washed away after first rain,Closed
+G1166,2026-10-30,4,"Sanitation, Zone B","Dustbin overflowing, waste not collected",In progress
+G1167,2026-10-30,8,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1168,2026-10-31,6,Public Works,Pothole patched last month has opened again,Closed
+G1169,2026-10-31,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,In progress
+G1170,2026-10-31,9,Social Welfare,Pension 4 mahine se nahi mili,Closed
+G1171,2026-10-31,12,"Water Works, Zone A","पानी की सप्लाई बंद है, 2 दिन हो गए",Reopened
+G1172,2026-10-31,6,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,Closed
+G1173,2026-10-31,7,"Water Works, Zone A",Ward 7 mein 8 din se paani nahi aa raha,In progress
+G1174,2026-10-31,12,"Water Works, Zone A",Ward 12 mein 4 din se paani nahi aa raha,Closed
+G1175,2026-11-01,11,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1176,2026-11-01,1,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Closed
+G1177,2026-11-01,4,"Sanitation, Zone B",Kachra 4 din se nahi uthaya gaya,Reopened
+G1178,2026-11-01,7,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Reopened
+G1179,2026-11-01,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1180,2026-11-02,12,"Water Works, Zone A","पानी की सप्लाई बंद है, 4 दिन हो गए",Closed
+G1181,2026-11-02,7,"Water Works, Zone A",Ward 7 mein 6 din se paani nahi aa raha,Reopened
+G1182,2026-11-02,6,Social Welfare,Budhapa pension installment nahi aayi,Closed
+G1183,2026-11-02,5,Social Welfare,Pension verification pending for months,Closed
+G1184,2026-11-02,2,Social Welfare,Pension 3 mahine se nahi mili,Closed
+G1185,2026-11-02,7,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Closed
+G1186,2026-11-03,9,Public Works,"Drain blocked, sewage entering houses",Reopened
+G1187,2026-11-03,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1188,2026-11-03,8,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1189,2026-11-03,11,"Electrical, Zone C","Streetlight not working for 6 days, area is dark",Closed
+G1190,2026-11-03,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Closed
+G1191,2026-11-03,6,Public Works,Road patch work washed away after first rain,Reopened
+G1192,2026-11-03,8,"Electrical, Zone C","Streetlight not working for 9 days, area is dark",Closed
+G1193,2026-11-03,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1194,2026-11-04,9,Public Works,Naali ka paani sadak par aa gaya hai,Reopened
+G1195,2026-11-04,9,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",Closed
+G1196,2026-11-04,10,Social Welfare,Budhapa pension installment nahi aayi,Closed
+G1197,2026-11-04,9,Public Works,Naali ka paani sadak par aa gaya hai,Reopened
+G1198,2026-11-04,10,Social Welfare,Pension verification pending for months,Closed
+G1199,2026-11-04,3,"Water Works, Zone A","पानी की सप्लाई बंद है, 2 दिन हो गए",Reopened
+G1200,2026-11-04,4,"Sanitation, Zone B",Kachra 2 din se nahi uthaya gaya,Reopened
+G1201,2026-11-04,7,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Reopened
+G1202,2026-11-04,9,General,Trade licence renewal delay,Closed
+G1203,2026-11-04,1,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Closed
+G1204,2026-11-04,5,Social Welfare,Budhapa pension installment nahi aayi,Reopened
+G1205,2026-11-04,12,"Water Works, Zone A",Ward 12 mein 8 din se paani nahi aa raha,Closed
+G1206,2026-11-04,12,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Reopened
+G1207,2026-11-04,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1208,2026-11-04,10,Social Welfare,Pension verification pending for months,Reopened
+G1209,2026-11-05,6,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",Closed
+G1210,2026-11-05,12,Public Works,Road patch work washed away after first rain,Closed
+G1211,2026-11-05,9,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Closed
+G1212,2026-11-05,6,Public Works,"Gadda bhar diya tha, ab phir se bada ho gaya",Closed
+G1213,2026-11-05,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1214,2026-11-05,7,Public Works,Sewer overflow near the market again,In progress
+G1215,2026-11-05,2,"Water Works, Zone A",Ward 2 mein 9 din se paani nahi aa raha,Closed
+G1216,2026-11-06,4,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1217,2026-11-06,5,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",In progress
+G1218,2026-11-06,4,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1219,2026-11-06,9,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1220,2026-11-06,9,Social Welfare,Pension 5 mahine se nahi mili,In progress
+G1221,2026-11-06,1,"Sanitation, Zone B",Kachra 9 din se nahi uthaya gaya,In progress
+G1222,2026-11-06,6,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1223,2026-11-06,12,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Reopened
+G1224,2026-11-06,4,"Sanitation, Zone B",Kachra 2 din se nahi uthaya gaya,Closed
+G1225,2026-11-06,6,"Electrical, Zone C",Complaint closed but the light is still off,Closed
+G1226,2026-11-06,4,Public Works,Pothole patched last month has opened again,In progress
+G1227,2026-11-07,7,"Water Works, Zone A","पानी की सप्लाई बंद है, 8 दिन हो गए",Closed
+G1228,2026-11-07,7,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1229,2026-11-07,8,"Electrical, Zone C","Streetlight not working for 4 days, area is dark",Reopened
+G1230,2026-11-07,12,"Water Works, Zone A",Ward 12 mein 3 din se paani nahi aa raha,Closed
+G1231,2026-11-07,12,"Water Works, Zone A",Ward 12 mein 6 din se paani nahi aa raha,Closed
+G1232,2026-11-07,12,"Water Works, Zone A",Ward 12 mein 2 din se paani nahi aa raha,Reopened
+G1233,2026-11-07,9,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Closed
+G1234,2026-11-07,10,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,In progress
+G1235,2026-11-07,6,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1236,2026-11-07,7,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1237,2026-11-07,5,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",In progress
+G1238,2026-11-08,1,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1239,2026-11-08,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Closed
+G1240,2026-11-08,3,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Closed
+G1241,2026-11-08,6,Social Welfare,Budhapa pension installment nahi aayi,Closed
+G1242,2026-11-08,2,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1243,2026-11-08,5,Social Welfare,"पेंशन का भुगतान नहीं हुआ, दूसरे दफ्तर भेज दिया",Closed
+G1244,2026-11-08,11,"Electrical, Zone C",Street light flickering and off every night,Closed
+G1245,2026-11-08,2,Social Welfare,Pension verification pending for months,Closed
+G1246,2026-11-09,11,"Electrical, Zone C",Complaint closed but the light is still off,Closed
+G1247,2026-11-09,5,Social Welfare,Budhapa pension installment nahi aayi,Closed
+G1248,2026-11-09,9,Public Works,"Drain blocked, sewage entering houses",Reopened
+G1249,2026-11-09,8,"Electrical, Zone C",Complaint closed but the light is still off,In progress
+G1250,2026-11-09,3,Public Works,"नाली जाम है, गंदा पानी बह रहा है",In progress
+G1251,2026-11-09,6,Public Works,Road patch work washed away after first rain,Closed
+G1252,2026-11-09,10,Public Works,"Nali overflow ho rahi hai, safai nahi hui",Closed
+G1253,2026-11-09,12,"Water Works, Zone A","पानी की सप्लाई बंद है, 4 दिन हो गए",Reopened
+G1254,2026-11-09,1,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Reopened
+G1255,2026-11-09,8,"Electrical, Zone C",Complaint closed but the light is still off,Reopened
+G1256,2026-11-10,9,"Sanitation, Zone B",Kachra 3 din se nahi uthaya gaya,In progress
+G1257,2026-11-10,9,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1258,2026-11-10,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1259,2026-11-10,10,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,In progress
+G1260,2026-11-10,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,In progress
+G1261,2026-11-10,1,Public Works,Naali ka paani sadak par aa gaya hai,Closed
+G1262,2026-11-10,2,"Electrical, Zone C",Street light flickering and off every night,Reopened
+G1263,2026-11-10,9,Public Works,"Drain blocked, sewage entering houses",Closed
+G1264,2026-11-10,8,"Sanitation, Zone B",Kachra 8 din se nahi uthaya gaya,Closed
+G1265,2026-11-10,1,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,In progress
+G1266,2026-11-10,3,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1267,2026-11-10,7,Public Works,Pothole patched last month has opened again,Closed
+G1268,2026-11-11,4,General,Birth certificate application status,Closed
+G1269,2026-11-11,7,Public Works,"Drain blocked, sewage entering houses",Closed
+G1270,2026-11-11,10,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1271,2026-11-11,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1272,2026-11-11,12,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1273,2026-11-11,1,Public Works,Pothole patched last month has opened again,In progress
+G1274,2026-11-11,5,General,Birth certificate application status,Closed
+G1275,2026-11-12,12,Public Works,Road patch work washed away after first rain,In progress
+G1276,2026-11-12,7,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,In progress
+G1277,2026-11-12,3,"Water Works, Zone A",Ward 3 mein 9 din se paani nahi aa raha,Closed
+G1278,2026-11-12,3,Public Works,Naali ka paani sadak par aa gaya hai,Closed
+G1279,2026-11-12,1,Public Works,Pothole patched last month has opened again,Closed
+G1280,2026-11-12,10,Social Welfare,"Pension payment pending, told to visit another office",In progress
+G1281,2026-11-13,1,Public Works,Pothole patched last month has opened again,In progress
+G1282,2026-11-13,10,"Sanitation, Zone B","Safai karmchari nahi aaye, kachra sadak par pada hai",Closed
+G1283,2026-11-13,9,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1284,2026-11-13,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1285,2026-11-13,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Closed
+G1286,2026-11-13,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",In progress
+G1287,2026-11-13,9,Public Works,Naali ka paani sadak par aa gaya hai,Closed
+G1288,2026-11-13,5,Social Welfare,Pension 6 mahine se nahi mili,Closed
+G1289,2026-11-14,12,General,Noise from marriage hall at night,Closed
+G1290,2026-11-14,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Reopened
+G1291,2026-11-14,1,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Closed
+G1292,2026-11-14,7,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Reopened
+G1293,2026-11-14,3,Public Works,"नाली जाम है, गंदा पानी बह रहा है",In progress
+G1294,2026-11-14,7,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Closed
+G1295,2026-11-14,11,"Electrical, Zone C","Streetlight not working for 5 days, area is dark",Reopened
+G1296,2026-11-14,8,"Electrical, Zone C",Complaint closed but the light is still off,Reopened
+G1297,2026-11-14,10,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1298,2026-11-14,4,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,In progress
+G1299,2026-11-15,3,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1300,2026-11-15,6,Social Welfare,Pension 3 mahine se nahi mili,In progress
+G1301,2026-11-15,12,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1302,2026-11-15,7,Public Works,"Nali overflow ho rahi hai, safai nahi hui",In progress
+G1303,2026-11-15,5,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1304,2026-11-15,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1305,2026-11-15,10,Social Welfare,Budhapa pension installment nahi aayi,Closed
+G1306,2026-11-15,7,"Water Works, Zone A","पानी की सप्लाई बंद है, 4 दिन हो गए",Reopened
+G1307,2026-11-16,8,"Electrical, Zone C","Streetlight not working for 3 days, area is dark",Reopened
+G1308,2026-11-16,3,Public Works,Sewer overflow near the market again,In progress
+G1309,2026-11-16,8,"Electrical, Zone C",Street light flickering and off every night,In progress
+G1310,2026-11-16,7,Public Works,"Nali overflow ho rahi hai, safai nahi hui",Reopened
+G1311,2026-11-16,1,"Sanitation, Zone B",Kachra 3 din se nahi uthaya gaya,Closed
+G1312,2026-11-16,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1313,2026-11-16,10,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Reopened
+G1314,2026-11-16,7,General,Request for new ration card,Closed
+G1315,2026-11-16,8,"Electrical, Zone C","Streetlight not working for 2 days, area is dark",In progress
+G1316,2026-11-17,2,Social Welfare,"Pension payment pending, told to visit another office",Closed
+G1317,2026-11-17,1,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1318,2026-11-17,12,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",In progress
+G1319,2026-11-17,6,Social Welfare,Pension verification pending for months,Closed
+G1320,2026-11-17,3,Public Works,Naali ka paani sadak par aa gaya hai,Reopened
+G1321,2026-11-17,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1322,2026-11-17,11,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1323,2026-11-18,7,Public Works,"Nali overflow ho rahi hai, safai nahi hui",Reopened
+G1324,2026-11-18,1,"Sanitation, Zone B",Kachra 7 din se nahi uthaya gaya,Closed
+G1325,2026-11-18,3,Public Works,Naali ka paani sadak par aa gaya hai,Closed
+G1326,2026-11-18,3,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Closed
+G1327,2026-11-18,6,Social Welfare,Pension 5 mahine se nahi mili,In progress
+G1328,2026-11-19,2,Social Welfare,"Pension payment pending, told to visit another office",In progress
+G1329,2026-11-19,7,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Reopened
+G1330,2026-11-19,2,Social Welfare,Budhapa pension installment nahi aayi,Closed
+G1331,2026-11-19,9,Public Works,"Nali overflow ho rahi hai, safai nahi hui",Closed
+G1332,2026-11-19,4,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Reopened
+G1333,2026-11-19,3,"Electrical, Zone C",Street light flickering and off every night,Reopened
+G1334,2026-11-19,11,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Reopened
+G1335,2026-11-19,7,"Water Works, Zone A","पानी की सप्लाई बंद है, 9 दिन हो गए",Reopened
+G1336,2026-11-19,9,"Water Works, Zone A",Ward 9 mein 9 din se paani nahi aa raha,Closed
+G1337,2026-11-20,8,"Electrical, Zone C","Streetlight not working for 9 days, area is dark",Closed
+G1338,2026-11-20,6,General,School timing complaint,Closed
+G1339,2026-11-20,4,"Sanitation, Zone B",Kachra 9 din se nahi uthaya gaya,Closed
+G1340,2026-11-20,8,"Electrical, Zone C",Complaint closed but the light is still off,Closed
+G1341,2026-11-20,1,"Sanitation, Zone B","Dustbin overflowing, waste not collected",In progress
+G1342,2026-11-20,8,"Electrical, Zone C",Complaint closed but the light is still off,Reopened
+G1343,2026-11-21,3,"Electrical, Zone C",Street light flickering and off every night,Reopened
+G1344,2026-11-21,3,"Electrical, Zone C",Street light flickering and off every night,Reopened
+G1345,2026-11-21,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Closed
+G1346,2026-11-21,6,Social Welfare,Pension verification pending for months,Closed
+G1347,2026-11-21,12,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,In progress
+G1348,2026-11-22,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Reopened
+G1349,2026-11-22,9,General,School timing complaint,Closed
+G1350,2026-11-22,2,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,In progress
+G1351,2026-11-22,11,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",Reopened
+G1352,2026-11-22,2,General,Park gate is locked in the evening,Closed
+G1353,2026-11-22,2,"Electrical, Zone C",Complaint closed but the light is still off,Closed
+G1354,2026-11-22,1,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,In progress
+G1355,2026-11-22,8,"Electrical, Zone C",Complaint closed but the light is still off,Closed
+G1356,2026-11-22,9,"Sanitation, Zone B",Kachra 5 din se nahi uthaya gaya,Closed
+G1357,2026-11-22,11,"Electrical, Zone C","Streetlight not working for 5 days, area is dark",Reopened
+G1358,2026-11-22,8,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",In progress
+G1359,2026-11-22,5,Social Welfare,Pension verification pending for months,Closed
+G1360,2026-11-23,9,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1361,2026-11-23,10,Social Welfare,Pension 9 mahine se nahi mili,Closed
+G1362,2026-11-23,7,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,In progress
+G1363,2026-11-23,9,Public Works,"Nali overflow ho rahi hai, safai nahi hui",Reopened
+G1364,2026-11-23,9,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Reopened
+G1365,2026-11-23,2,"Electrical, Zone C","Streetlight not working for 3 days, area is dark",Closed
+G1366,2026-11-23,12,"Water Works, Zone A","पानी की सप्लाई बंद है, 3 दिन हो गए",Closed
+G1367,2026-11-23,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1368,2026-11-24,8,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Reopened
+G1369,2026-11-24,1,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,In progress
+G1370,2026-11-24,7,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Reopened
+G1371,2026-11-24,6,Public Works,Road patch work washed away after first rain,Reopened
+G1372,2026-11-24,3,"Electrical, Zone C","बत्ती खराब है, अंधेरा रहता है",In progress
+G1373,2026-11-24,7,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",Reopened
+G1374,2026-11-24,1,Public Works,"Gadda bhar diya tha, ab phir se bada ho gaya",Closed
+G1375,2026-11-24,12,"Water Works, Zone A",Ward 12 mein 9 din se paani nahi aa raha,Reopened
+G1376,2026-11-24,8,"Electrical, Zone C","Streetlight not working for 7 days, area is dark",Reopened
+G1377,2026-11-25,7,Public Works,Naali ka paani sadak par aa gaya hai,Closed
+G1378,2026-11-25,5,Social Welfare,Pension verification pending for months,Closed
+G1379,2026-11-25,6,Public Works,Road patch work washed away after first rain,In progress
+G1380,2026-11-25,12,"Water Works, Zone A",Low water pressure in our lane since the pipeline repair,Reopened
+G1381,2026-11-25,8,"Electrical, Zone C",Street light flickering and off every night,In progress
+G1382,2026-11-26,12,Public Works,Sadak ka gaddha repair hua par phir se ban gaya,Reopened
+G1383,2026-11-26,7,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Closed
+G1384,2026-11-26,8,"Electrical, Zone C",Street light flickering and off every night,Closed
+G1385,2026-11-26,3,Public Works,"नाली जाम है, गंदा पानी बह रहा है",Reopened
+G1386,2026-11-27,6,Public Works,Road patch work washed away after first rain,Reopened
+G1387,2026-11-27,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",In progress
+G1388,2026-11-27,4,"Sanitation, Zone B","Dustbin overflowing, waste not collected",Closed
+G1389,2026-11-27,5,Social Welfare,Budhapa pension installment nahi aayi,Reopened
+G1390,2026-11-27,3,Public Works,"Drain blocked, sewage entering houses",Closed
+G1391,2026-11-27,7,"Water Works, Zone A","No water supply since morning, pipeline leaking near the chowk",In progress
+G1392,2026-11-27,4,"Sanitation, Zone B",Kachra 6 din se nahi uthaya gaya,Closed
+G1393,2026-11-28,6,Public Works,Road patch work washed away after first rain,Closed
+G1394,2026-11-28,4,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1395,2026-11-28,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,In progress
+G1396,2026-11-28,8,"Electrical, Zone C","Gali ki batti kharab hai, 2 baar complaint kar chuka hoon",Closed
+G1397,2026-11-28,12,"Water Works, Zone A",Pipeline repair hua par paani phir band ho gaya,Reopened
+G1398,2026-11-28,6,Social Welfare,Pension 8 mahine se nahi mili,Closed
+G1399,2026-11-28,8,"Electrical, Zone C",Complaint closed but the light is still off,Closed
+G1400,2026-11-28,9,"Water Works, Zone A",Pani bahut kam pressure se aa raha hai,Closed
+G1401,2026-11-28,4,Public Works,"सड़क पर गड्ढे हैं, मरम्मत के बाद भी",Reopened
+G1402,2026-11-28,4,"Sanitation, Zone B",कचरा गाड़ी इस हफ्ते नहीं आई,Closed
+G1403,2026-11-28,4,"Sanitation, Zone B",Garbage pile near the school gate is not cleared,Closed
+G1404,2026-11-29,1,Public Works,Pothole patched last month has opened again,Reopened
+G1405,2026-11-29,9,Public Works,Naali ka paani sadak par aa gaya hai,In progress
